@@ -1,1 +1,1 @@
-Welcome to the api32 wiki!
+Welcome to the Api32 wiki!
